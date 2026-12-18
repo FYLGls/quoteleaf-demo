@@ -44,3 +44,15 @@ https://github.com/enzoruiz/3dbinpacking
 {"box": "X", "orientation": [100, 50, 30], "capacity": 0, "boxes": null, "spare": null}
 
 ```
+
+## 店铺贡献额为正，哪些商品仍在亏损？
+
+三款商品合计贡献额 130 元。A 贡献 220 元，B 亏 40 元，C 亏 50 元。假设销量及其余成本不变，B 的广告保本上限为 225 元；C 即使不投广告也差 30 元。实际调整预算可能改变销量。未扣固定开支，数据为虚构示例。
+
+![中文离线计算器](Profit-CN.png)
+
+### SKU contribution and break-even ad spend
+
+Sample only. Paste tab-separated totals for up to 5,000 SKUs in one currency. B exceeds its static ad ceiling by 40. C loses 30 even before ad spend. Contribution excludes unlisted costs and overhead.
+
+![English sample](Profit-EN.png)
