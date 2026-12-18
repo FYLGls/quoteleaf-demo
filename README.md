@@ -2,6 +2,17 @@
 
 输入订单总成本和目标毛利率，算出达到目标的最低税前售价。使用 Python 3 标准库，本地运行，无需上传订单。
 
+**[免费下载报价脚本](quote.py) · [查看三组商家案例](MERCHANT.md) · [反馈需求](https://github.com/FYLGls/quoteleaf-demo/issues)**
+
+| 你想知道什么 | 示例结果 | 可用状态 |
+|---|---|---|
+| 成本 75 元，毛利率要达到 25%，最低报多少？ | 100 元 | 免费脚本，Python 3 |
+| 一张订单分两笔收款又退了 10 元，到账齐了吗？ | 60 + 50 − 10 = 100 元 | 对账案例预览 |
+| 缺 33 件，40 件起订，12 件一箱，怎么买？ | 买 48 件，多 15 件 | 补货案例预览 |
+| 每箱能装 8 件，但限重只允许 5 件，12 件要几箱？ | 3 箱 | 装箱案例预览 |
+
+**English** · Download the free Python 3 pricing script above. For a cost of 75 and a target gross margin of 25%, run `python quote.py 75 25`. The [merchant examples](MERCHANT.md) show sample output only. No payment or signup required.
+
 ## 试算
 
 下载本仓库中的 [quote.py](quote.py)，在文件所在目录运行
