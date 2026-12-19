@@ -2,7 +2,7 @@
 
 输入订单总成本和目标毛利率，算出达到目标的最低税前售价。使用 Python 3 标准库，本地运行，无需上传订单。
 
-**[免费下载报价脚本](quote.py) · [查看三组商家案例](MERCHANT.md) · [反馈需求](https://github.com/FYLGls/quoteleaf-demo/issues)**
+**[免费下载报价脚本](quote.py) · [查看三组商家案例](MERCHANT.md) · [到门成本案例 / Landed cost](LANDED-COST.md) · [反馈需求](https://github.com/FYLGls/quoteleaf-demo/issues)**
 
 | 你想知道什么 | 示例结果 | 可用状态 |
 |---|---|---|
