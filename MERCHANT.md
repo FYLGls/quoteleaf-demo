@@ -56,3 +56,13 @@ https://github.com/enzoruiz/3dbinpacking
 Sample only. Paste tab-separated totals for up to 5,000 SKUs in one currency. B exceeds its static ad ceiling by 40. C loses 30 even before ad spend. Contribution excludes unlisted costs and overhead.
 
 ![English sample](Profit-EN.png)
+
+## Stock Planner · 整箱补货
+
+Two products each need 33 units. One ships in packs of 12 with a 40-unit minimum, the other in packs of 10 with no minimum. Order 48 and 40 respectively. At unit costs of 8 and 6, these order constraints add 162 to the purchase budget. This is inventory value, not a realized loss.
+
+![English preview](Stock-EN.png)
+
+同样缺 33 件，箱规和起订量决定实际采购件数。样例中额外购入 22 件，合计占用资金 162。预测假设日销稳定，在途量仅包含交期内确认到货的数量。以下为演示数据。
+
+![中文演示](Stock-CN.png)
